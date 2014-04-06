@@ -1,4 +1,4 @@
-### Welcome to Scientific Corpus Maganer
+### Welcome to Scientific Corpus Maganer - Sci-Corpus
 
 Sci-Corpus was created to help you to manage your personal corpus from scientific texts such as articles, reviews, letters, etc. 
 
