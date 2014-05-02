@@ -16,12 +16,12 @@ If is shown some dependencies fault, please read the text bellow.
 
 Before you install Sci Corpus, you must install some dependencies as follows:
 
-1. * Python 2.7 or later.
-2. * PySide 1.2 or later.
+1. Python 2.7 or later.
+2. PySide 1.2 or later.
 
 The dependencies bellow are not always required because some distribution of Python already have it.
 
-3. * SQLite x.x or later.
+3. SQLite x.x or later.
 
 After that, open a terminal and execute, inside the sci-corpus package you download:
 
