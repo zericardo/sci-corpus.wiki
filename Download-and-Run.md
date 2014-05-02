@@ -1,7 +1,7 @@
 First, you need to download the code or the executable for your operating system.
 
-[Repository code](https://github.com/zericardo182/sci-corpus.git)
-[Distributions](https://sourceforge.net/projects/scicorpus/)
+* [Repository code](https://github.com/zericardo182/sci-corpus.git)
+* [Distributions](https://sourceforge.net/projects/scicorpus/)
 
 ## Running from executable
 Sorry, no distribution available yet. We will provide executable as soon as possible on Source Forge website.
