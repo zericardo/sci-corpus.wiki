@@ -1,3 +1,6 @@
+![Sci Corpus Logo](https://github.com/zericardo182/sci-corpus/blob/master/sci_corpus/ui/icons/Logo_Sci_Corpus_Without_Version.png)
+
+
 ### Welcome to Sci-Corpus
 
 Sci-Corpus was created to help you to manage your personal corpus from scientific texts such as articles, reviews, letters, etc. 
