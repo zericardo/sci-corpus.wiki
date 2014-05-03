@@ -4,11 +4,22 @@ If you never have opened Sci Corpus, when you first run, it will asked you to pr
 This workplace will be the place where you will put your files, not restrictively, but preferable. 
 We recommend to you leave the option to create a folder Sci Corpus. If this folder exists you just need to use it.
 
-When you download the code you can find a folder named examples
+When you download the code you can find a folder named examples, with of course, examples of .db file and even .xml and .csv.
 
 ## Opening a file (db)
 
 ## Importing a file (xml,csv)
+
+At this time we not provide many functions to ensure import data securely. Add keep in mind that an importation is always add in the file (.db) opened. So, before import a new file, we recommend to you close you working file, and make an import file a blank file to check its consistency. 
+
+### XML file format
+
+### CSV file format
+
+Please, use a ; (semi-colon) as separator and " (double quote) to mark strings. Other formats will not work.
+Each column represents a category, sentence and reference and each row represents an entry. The order of the columns are important.
+
+| Section | Sub Section | Function | Sentence | Reference |
 
 ## Categories
 
