@@ -10,7 +10,7 @@ When you download the code you can find a folder named examples, with of course,
 
 ## Importing a file (xml,csv)
 
-At this time we not provide many functions to ensure import data securely. Add keep in mind that an importation is always add in the file (.db) opened. So, before import a new file, we recommend to you close you working file, and make an import file a blank file to check its consistency. 
+At this time we not provide many functions to ensure import data securely. Keep in mind that when you import, the content is always added in the file (.db) opened. So, before import a new file, we recommend to you close you working file and make an import with a blank file to check its consistency. 
 
 ### XML file format
 
