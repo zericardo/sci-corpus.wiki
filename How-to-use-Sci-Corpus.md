@@ -7,11 +7,11 @@ We recommend to you leave the option to create a folder Sci Corpus. If this fold
 TIPS: If you would like to synchronize your files between machines and devices, do it following the steps bellow:
 
 1. Create a folder named as Sci Corpus in your sync folder (like DropBox, Copy, SyncTorrent);
-2.a If you are using executable, on Windows or Linux, put it inside the folder, before you first open it;
-2.b If you are using the code; do nothing;
+2. a. If you are using executable, on Windows or Linux, put it inside the folder, before you first open it;
+2. b. If you are using the code; do nothing;
 3. Open your Sci Corpus program;
-4.a When you are asked by a workplace, choose the folder created in step 1, and unchecked the option to create a folder Sci Corpus, because it was previously create by you;
-4.b Idem for other operational system, if you have more then one;
+4. a. When you are asked by a workplace, choose the folder created in step 1, and unchecked the option to create a folder Sci Corpus, because it was previously create by you;
+4. b. Idem for other operational system, if you have more then one;
 5. The program will create a new folder, if it not exists, called Examples and some configuration files with extension .ini - do not delete it;
 
 ## Opening a file (db)
