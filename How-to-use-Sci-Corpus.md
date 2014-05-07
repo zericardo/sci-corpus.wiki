@@ -4,7 +4,15 @@ If you never have opened Sci Corpus, when you first run, it will asked you to pr
 This workplace will be the place where you will put your files, not restrictively, but preferable. 
 We recommend to you leave the option to create a folder Sci Corpus. If this folder exists you just need to use it.
 
-When you download the code you can find a folder named examples, with of course, examples of .db file and even .xml and .csv.
+TIPS: If you would like to synchronize your files between machines and devices, do it following the steps bellow:
+
+1. Create a folder named as Sci Corpus in your sync folder (like DropBox, Copy, SyncTorrent);
+2.a If you are using executable, on Windows or Linux, put it inside the folder, before you first open it;
+2.b If you are using the code; do nothing;
+3. Open your Sci Corpus program;
+4.a When you are asked by a workplace, choose the folder created in step 1, and unchecked the option to create a folder Sci Corpus, because it was previously create by you;
+4.b Idem for other operational system, if you have more then one;
+5. The program will create a new folder, if it not exists, called Examples and some configuration files with extension .ini - do not delete it;
 
 ## Opening a file (db)
 
@@ -48,3 +56,11 @@ Explain what is.
 Such as categories and sentences are disposed on viewers. Each category has individual list view and when you select an element, next list will be update with this selection. If you select two or more elements in the same category list view will provide you a AND function. Examples: ... Figures: ...
 
 To simplify the work and provide another form to visualize your data, you can see the sentences in a table view. You can change the fields that are visualized there adding or removing.
+
+
+## Configuration files
+
+There are two configuration files a scicorpus.ini that has initial configuration and a scicorpuspref.ini where we save your personal preferences.
+    * scicorpus.ini file must be together executable, always;
+    * scicorpuspref.ini file must be into the folder that is your workplace, always;
+    * Do not delete or change those files manually;
