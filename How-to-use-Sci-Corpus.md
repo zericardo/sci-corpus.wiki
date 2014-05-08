@@ -17,7 +17,7 @@ TIPS: If you would like to synchronize your files between machines and devices, 
 
 ## Importing a file (xml,csv)
 
-At this time we not provide many functions to ensure import data securely. Keep in mind that when you import, the content is always added in the file (.db) opened. So, before import a new file, we recommend to you close you working file and make an import with a blank file to check its consistency. 
+At this time we not provide many functions to ensure import data securely. Keep in mind that when you import the content is always added in the file (.db) opened. So, before import a new file, we recommend to you close you working file and make the import with a blank file to check its consistency. 
 
 ### XML file format
 
