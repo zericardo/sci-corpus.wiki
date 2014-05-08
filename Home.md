@@ -106,4 +106,4 @@ To simplify the work and provide another form to visualize your data, you can se
 
 ## Configuration files
 
-There is a configuration file called scicorpus.ini (hidden file) that contains your preferences. It will stay in your home folder. If you have more then one OS or machine, you need to configure each one just one time each. In the future we will provide an import/export preferences.
+There is a configuration file called **scicorpus.ini** (hidden file) that contains your preferences and it will stay in your home folder. If you have more then one OS or machine, you need to configure each one just one time, each. In the future we will provide an import/export preferences.
