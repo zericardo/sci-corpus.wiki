@@ -1,13 +1,12 @@
+# Welcome to Sci Corpus
+
 ![Sci Corpus Logo](https://github.com/zericardo182/sci-corpus/raw/master/sci_corpus/ui/icons/Logo_Sci_Corpus_Without_Version.png)
 
-# Welcome to Sci Corpus
 ### Your Scientific Corpus Manager
 
 Sci Corpus was created to help you to manage your personal corpus from scientific texts such as articles, reviews, letters, etc. It was based on scientific writting techniques presented by Professor's Chu and Xuxa :). More information can be found here [Escrita Científica](www.escritacientifica.com).
 
 We will write more information about it, as soon as possible!
-
-Enjoy :)
 
 ## First steps
 
@@ -17,6 +16,7 @@ First, you need to download the code or the executable for your operating system
 * [Distributions](https://sourceforge.net/projects/scicorpus/)
 
 ## Running from executable
+
 Sorry, no distribution available yet. We will provide executable as soon as possible on Source Forge website.
 
 ## Running from code
@@ -103,7 +103,6 @@ Explain what is.
 Such as categories and sentences are disposed on viewers. Each category has individual list view and when you select an element, next list will be update with this selection. If you select two or more elements in the same category list view will provide you a AND function. Examples: ... Figures: ...
 
 To simplify the work and provide another form to visualize your data, you can see the sentences in a table view. You can change the fields that are visualized there adding or removing.
-
 
 ## Configuration files
 
