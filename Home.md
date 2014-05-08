@@ -8,6 +8,8 @@ Sci Corpus was created to help you to manage your personal corpus from scientifi
 
 We will write more information about it, as soon as possible!
 
+**Authors:** [Daniel C. Pizetta](https://github.com/dpizetta), [Jose R.F. Ronqui] (https://github.com/zericardo182), [Tiago Campos](https://github.com/tiagocampo) all of them are Computational Physicists at Institute of Physics of Sao Carlos - University of Sao Paulo - Brazil.
+
 ## First steps
 
 First, you need to download the code or the executable for your operating system.
