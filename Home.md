@@ -27,7 +27,7 @@ Sorry, no distribution available yet. We will provide executable as soon as poss
 
 To run the code you need to execute the following line:
 
-`$ python scicorpus.py `
+`$ python scicorpus`
 
 * Tips: if you are on Windows, associate the .py file file Python interpreter and execute with a double click. If you prefer, create a shortcut in desktop area.
 
