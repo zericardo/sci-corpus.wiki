@@ -46,7 +46,7 @@ The dependencies bellow are not always required because some distribution of Pyt
 
 After that, open a terminal and execute, inside sci-corpus package you download:
 
-`# python setup.py install`
+`# easy_install https://github.com/zericardo182/sci-corpus/archive/master.zip`
 
 It will check the dependencies and run the installer which will install your sci-corpus in python/dist-packages. If any dependence was not checked, please, provide the installation for it.
 
