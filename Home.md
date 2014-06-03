@@ -151,7 +151,7 @@ One characteristic that is different in this area if compared with the section o
 
 It is also interesting to tell that when a section is selected, all categories related with that section will be highlited automatically in the categories list. The following image ilustrates this.
 
-![Section selected: categories highlighted](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/categoriesHighlight.png)
+![Section selected: categories highlighted](https://github.com/zericardo182/sci-corpus/raw/master/docs/images/categoryHighlight.png)
 
 
 ### Strategy
