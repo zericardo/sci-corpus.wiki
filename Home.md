@@ -137,7 +137,11 @@ All the removal process is represented in the following three images.
 
 If you already started to fill the components and strategies related with a section, but then you decide to change that section name, you don't need to remove it! This is why the "update" button is! When you you use it, it updates the section name, keeping all the categories and strategies related with that section.
 
-To use, you first need to select the section you want to update, and then, after writing the new section name in the text field in the section area, you just need to click update! After that, the  section's name will be changed (as shown in the images bellow). 
+To use, you first need to select the section you want to update, and then, after writing the new section name in the text field in the section area, you just need to click update! After that, you will be asked if you really want to update the section name. If you answer yes, then the  section name will be changed (as shown in the images bellow). 
+
+![Removing section: state of the sction list after the section removal](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionUpdateBefore.png)
+
+![Removing section: state of the sction list after the section removal](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionUpdateAfter.png)
 
 
 
