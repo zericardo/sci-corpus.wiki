@@ -120,6 +120,10 @@ In the following picture, we show the appearence of the section list, after some
 
 ![Section list view, after some items be added](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionExample.png)
 
+You can use the "minus" button to remove a selected section from the section view. 
+To do that, you need to select the section you wanto to remove from the section list and click in the minus option. After that a question will be made, asking if you really want to remove that section from the section list, if you answer yes, then the section will be removed from the list. 
+It's interesting to notice that all categories and stragies related with the removed section will be automatically related with the "Not Classified" section. 
+
 ### Components
 
 ### Strategies
