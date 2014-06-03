@@ -108,10 +108,17 @@ Categories are the division and classification you would put your sentences to c
 ### Section
 
 This field of the program mus be filled with all available sections present in your corpus (e. g. Abstract, Introduction, Conclusion, etc...).
-The following image show the section list when you open the program for the first time. As you can notice, only the category "Not Classified" will be in the section list.
+
+The following image show the section list when you open the program for the first time. As you can notice, only the category "Not Classified" will be in the section list. 
 
 ![Empty sentence list example](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionEmptyExample.png)
 
+In this image, we can also notice the presence of three buttons in the section area - "plus", "minus" and "update"
+The "plus" button can be used to add new sections to the section list. After adding a new section it will be automatically displayed in the section list. 
+
+In the following picture, we show the appearence of the section list, after some items be added.
+
+![Section list view, after some items be added](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionExample.png)
 
 ### Components
 
