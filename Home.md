@@ -108,7 +108,7 @@ Categories are the division and classification you would put your sentences to c
 ### Section
 
 This field of the program mus be filled with all available sections present in your corpus (e. g. Abstract, Introduction, Conclusion, etc...).
-The following image show the sction list when you open the program for the first time. As you can notice, only the category "Not Classified" will be in the section list.
+The following image show the section list when you open the program for the first time. As you can notice, only the category "Not Classified" will be in the section list.
 
 ![Empty sentence list example](https://github.com/zericardo182/sci-corpus/raw/master/docs/images/sentenceEmptyExample.png)
 
