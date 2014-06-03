@@ -107,11 +107,11 @@ Categories are the division and classification you would put your sentences to c
 
 ### Section
 
-Explain what is.
+This field of the program mus be filled with all available sections present in your corpus (e. g. Abstract, Introduction, Conclusion, etc...).
 
-### Sub Section
+### Component
 
-### Function
+### Strategies
 
 ## Sentence
 
