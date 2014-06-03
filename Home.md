@@ -103,7 +103,10 @@ Each column represents a category, sentence and reference and each row represent
 
 ## Categories
 
-Categories are the division and classification you would put your sentences to compose you _corpus_. Each category has some common functions like ADD, UPDATE and REMOVE.
+Categories are the division and classification you would put your sentences to compose you _corpus_. Each category has some common functions like ADD ("plus"button), UPDATE ("update" button) and REMOVE ("minus" button).
+
+It is important to keep in mind that every sentence added to the database will be included in at least one of the categories bellow (section, component and strategy). 
+All categories are also related, so one section have specific component associated with and each component also have strategies associated.
 
 ### Section
 
