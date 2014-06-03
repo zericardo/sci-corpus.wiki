@@ -139,15 +139,25 @@ If you already started to fill the components and strategies related with a sect
 
 To use, you first need to select the section you want to update, and then, after writing the new section name in the text field in the section area, you just need to click update! After that, you will be asked if you really want to update the section name. If you answer yes, then the  section name will be changed (as shown in the images bellow). 
 
-![Removing section: state of the sction list after the section removal](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionUpdateBefore.png)
+![Updating section: state of the sction list before the section update](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionUpdateBefore.png)
 
-![Removing section: state of the sction list after the section removal](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionUpdateAfter.png)
+![Updating section: state of the sction list after the section update](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionUpdateAfter.png)
+
+### Component
+
+The components area is similar to the section area and has basically the same functionalities. So if you want to understand how the buttons work, take a look in the previous item.
+
+One characteristic that is different in this area if compared with the section one is that, when you add a new category, if you select a section, this category will be included as being one category of this specific section. If you don't select anything, than it will be included inside the "Not Classified" section.
+
+It is also interesting to tell that when a section is selected, all categories related with that section will be highlited automatically in the categories list. The following image ilustrates this.
+
+![Section selected: categories highlighted](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/categoriesHighlight.png)
 
 
+### Strategy
 
-### Components
-
-### Strategies
+This area works exactly in the same way of the other ones. 
+Each strategy is associated with a category and when you select a specific category, all related strategies will be highlighted automatically.
 
 ## Sentence
 
