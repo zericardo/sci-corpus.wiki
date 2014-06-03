@@ -40,6 +40,16 @@ Before you install Sci Corpus, you must install some dependencies as follows:
 1. [Python](https://www.python.org/downloads/) 2.7.5 or later, not Python 3.
 2. [PySide](http://qt-project.org/wiki/Get-PySide) 1.2.1 or later.
 
+3. ReportLab 3.1.7 or later
+From executables (Windows)
+https://pypi.python.org/pypi/reportlab/#downloads
+From Python (Linux/Windows)
+``easy_install reportlab`` or ``pip install reportlab``
+
+3. LXML XXX or later
+
+https://pypi.python.org/pypi/reportlab/#downloads
+
 The dependencies bellow are not always required because some distribution of Python already have it.
 
 3. SQLite x.x or later.
