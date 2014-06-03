@@ -124,6 +124,13 @@ You can use the "minus" button to remove a selected section from the section vie
 To do that, you need to select the section you wanto to remove from the section list and click in the minus option. After that a question will be made, asking if you really want to remove that section from the section list, if you answer yes, then the section will be removed from the list. 
 It's interesting to notice that all categories and stragies related with the removed section will be automatically related with the "Not Classified" section. 
 
+All the removal process is represented in the following three images.
+
+![Removing section: a section from the list is selected](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionRemoveBefore.png)
+
+![Removing section: question](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionQuestion.png)
+
+![Removing section: state of the sction list after the section removal](https://raw.githubusercontent.com/zericardo182/sci-corpus/master/docs/images/sectionRemoveAfter.png)
 ### Components
 
 ### Strategies
