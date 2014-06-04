@@ -21,7 +21,7 @@ First, you need to download the code or the executable for your operating system
 
 ## Running from executable
 
-Sorry, no distribution available yet. We will provide executable as soon as possible on Source Forge website.
+Sorry, no distribution available yet. We will provide an executable as soon as possible on Source Forge website.
 
 ## Running from code
 
@@ -32,6 +32,14 @@ To run the code you need to execute the following line:
 * Tips: if you are on Windows, associate the .py file file Python interpreter and execute with a double click. If you prefer, create a shortcut in desktop area.
 
 If is shown some dependencies fault, please read the text bellow.
+
+## Installing Sci Corpus
+
+You need Python 2.7 to run this program, see also the dependencies bellow. After that, open a terminal and execute:
+
+`# easy_install https://github.com/zericardo182/sci-corpus/archive/master.zip`
+
+It will check the dependencies and run the installer which will install your sci-corpus in python/dist-packages. If any dependence was not installed, please, provide the installation for it.
 
 ## Installing dependencies
 
@@ -60,6 +68,14 @@ From Python (Linux/Windows)
 * ``easy_install reportlab`` or 
 * ``pip install reportlab``
 
+The dependencies bellow are not always required because some distribution of Python already have it.
+
+### SQLite x.x or later.
+
+From executables (Windows)
+
+From Python (Linux/Windows)
+
 ### LXML XXX or later
 
 From executables (Windows)
@@ -69,18 +85,6 @@ From executables (Windows)
 From Python (Linux/Windows)
 
    *  ``pip install lxml``
-
-https://pypi.python.org/pypi/reportlab/#downloads
-
-The dependencies bellow are not always required because some distribution of Python already have it.
-
-3. SQLite x.x or later.
-
-After that, open a terminal and execute, inside sci-corpus package you download:
-
-`# easy_install https://github.com/zericardo182/sci-corpus/archive/master.zip`
-
-It will check the dependencies and run the installer which will install your sci-corpus in python/dist-packages. If any dependence was not checked, please, provide the installation for it.
 
 ## First running
 
