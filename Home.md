@@ -4,9 +4,9 @@
 
 ### Your Scientific Corpus Manager
 
-Sci Corpus was created to help you to manage your personal corpus from scientific texts such as articles, reviews, letters, etc. It was based on scientific writting techniques presented by Professor's Chu and Xuxa :). More information can be found here [Escrita Científica](www.escritacientifica.com).
+Sci Corpus was created to help you to manage your personal corpus from scientific texts such as articles, reviews, letters, etc. It was based on scientific writing techniques presented by Prof. Osvaldo Novais de Oliveira Junior and Prof. Valtencir Zucolotto. More information can be found here [Escrita Científica](www.escritacientifica.com).
 
-We will write more information about it, as soon as possible!
+We will write more information about it as soon as possible!
 
 **Authors:** [Daniel C. Pizetta](https://github.com/dpizetta), [Jose R.F. Ronqui] (https://github.com/zericardo182), [Tiago Campos](https://github.com/tiagocampo) all of them are Computational Physicists at Institute of Physics of Sao Carlos - University of Sao Paulo - Brazil.
 
@@ -17,29 +17,18 @@ We will write more information about it, as soon as possible!
 First, you need to download the code or the executable for your operating system.
 
 * [Repository code](https://github.com/zericardo182/sci-corpus.git)
-* [Distributions](https://sourceforge.net/projects/scicorpus/)
+* [Distributions](https://github.com/zericardo182/sci-corpus/releases)
 
-## Running from executable
+## Installing Sci Corpus on Linux
 
-Sorry, no distribution available yet. We will provide an executable as soon as possible on Source Forge website.
+You need Python 2.7 to run this program, see also the dependencies bellow. After you download the source code, enter into the folder and execute on terminal the following command:
 
-## Running from code
+`# python setup.py install`
 
-To run the code you need to execute the following line:
+It will check the dependencies, download them and install if necessary. After that it will run the installer for sci-corpus. You can call it in terminal with
+`$ scicorpus.py` 
 
-`$ python scicorpus`
-
-* Tips: if you are on Windows, associate the .py file file Python interpreter and execute with a double click. If you prefer, create a shortcut in desktop area.
-
-If is shown some dependencies fault, please read the text bellow.
-
-## Installing Sci Corpus
-
-You need Python 2.7 to run this program, see also the dependencies bellow. After that, open a terminal and execute:
-
-`# easy_install https://github.com/zericardo182/sci-corpus/archive/master.zip`
-
-It will check the dependencies and run the installer which will install your sci-corpus in python/dist-packages. If any dependence was not installed, please, provide the installation for it.
+If any trouble in dependencies, please, provide the installation for it as follows.
 
 ## Installing dependencies
 
@@ -88,8 +77,8 @@ From Python (Linux/Windows)
 
 ## First running
 
-If you never have opened Sci Corpus, when you first run, it will asked you to provide a workplace name.
-This workplace will be the place where you will put your files, not restrictively, but preferable. 
+If you never have opened Sci Corpus, when you first run, it will asked you to provide a work space name.
+This work space will be the place where you will put your files, not restrictively, but preferable. 
 We recommend to you leave the option to create a folder Sci Corpus. If this folder exists you just need to use it.
 
 TIPS: If you would like to synchronize your files between machines and devices, do it following the steps bellow:
@@ -103,7 +92,9 @@ TIPS: If you would like to synchronize your files between machines and devices, 
 
 ## Opening a file (db)
 
-## Importing a file (xml,csv)
+All data is write in a database file. In the repository we provide a folder examples, with a db file with many phrases.
+
+## Importing a file (xml,csv, json)
 
 At this time we not provide many functions to ensure import data securely. Keep in mind that when you import the content is always added in the file (.db) opened. So, before import a new file, we recommend to you close you working file and make the import with a blank file to check its consistency. 
 
@@ -114,7 +105,7 @@ At this time we not provide many functions to ensure import data securely. Keep 
 Please, use a ; (semi-colon) as separator and " (double quote) to mark strings. Other formats will not work.
 Each column represents a category, sentence and reference and each row represents an entry. The order of the columns are important.
 
-| Section | Sub Section | Function | Sentence | Reference |
+| Section | Component | Strategy | Sentence | Reference |
 
 ## Categories
 
