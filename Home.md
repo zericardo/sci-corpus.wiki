@@ -117,6 +117,22 @@ Each column represents a category, sentence and reference and each row represent
 
 | Section | Component | Strategy | Sentence | Reference |
 
+## Exporting a file (xml, csv, json) and print to PDF
+
+### XML, CSV and JSON
+
+You can export the database into this three formats: XML, CSV and JSON. To do so, just click in File > Export. Then, fill the name field with the desirable extension and the file will be generated.
+
+This files formats are intend to be exported and only used as backups. If you try to edit them and make some mistake the file will be useless to program. Please, be carefull.
+
+### Print to PDF
+
+If you click in File > Print to PDF a window like this will appear. 
+
+![Print to PDF window](https://raw.githubusercontent.com/zericardo182/sci-corpus/67bb13c8fb0bac1560d603ae370b3829d54579e7/docs/images/exportToPDF.png)
+
+Just fill the fields with the information you want and click OK. If you have the option ("Open ofter create") checked, the PDF will automatically open.
+
 ## Categories
 
 Categories are the division and classification you would put your sentences to compose you _corpus_. Each category has some common functions like ADD ("plus" button), UPDATE ("update" button) and REMOVE ("minus" button).
