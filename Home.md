@@ -6,6 +6,8 @@
 
 Sci Corpus was created to help you to manage your personal corpus from scientific texts such as articles, reviews, letters, etc. It was based on scientific writing techniques presented by Prof. Osvaldo Novais de Oliveira Junior and Prof. Valtencir Zucolotto. More information can be found here [Escrita Científica](www.escritacientifica.com).
 
+More information about the scientific writing technique SciCorpus was based on could be found in the book [Writing Scientific Papers in English Successfully - Editors: Ehtel Schuster, Haim Levkowitz and Osvaldo Novaes Oliveira Jr](http://www.amazon.com/Writing-Scientific-Papers-English-Successfully/dp/8588533979/ref=sr_1_1?ie=UTF8&qid=1437047078&sr=8-1&keywords=writing+scientific+papers+in+english+successfully).
+
 We will write more information about it as soon as possible!
 
 **Authors:** [Daniel C. Pizetta](https://github.com/dpizetta), [Jose R.F. Ronqui] (https://github.com/zericardo182), [Tiago Campos](https://github.com/tiagocampo) all of them are Computational Physicists at Institute of Physics of Sao Carlos - University of Sao Paulo - Brazil.
@@ -18,6 +20,10 @@ First, you need to download the code or the executable for your operating system
 
 * [Repository code](https://github.com/zericardo182/sci-corpus.git)
 * [Distributions](https://github.com/zericardo182/sci-corpus/releases)
+
+## The easiest way - Use binary files
+
+Just go to downloads page and download the last binary for your system. Recommended: Windows 7 or better, Linux Ubuntu 12.04 or better.
 
 ## Installing Sci Corpus on Linux
 
